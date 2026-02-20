@@ -19150,5 +19150,12 @@
     "author": "marcelflymark",
     "description": "Insert line breaks into tables on mobile devices via shortcut or toolbar.",
     "repo": "marcelflymark/new-line-break-inside-table-cell"
+  },
+  {
+    "id": "task-panel",
+    "name": "Task Panel",
+    "author": "n00wb",
+    "description": "A sidebar panel that shows all tasks from the active note, grouped by heading, always in sync.",
+    "repo": "CM0NKI/obsidian-task-panel"
   }
 ]
